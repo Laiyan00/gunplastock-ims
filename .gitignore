@@ -1,0 +1,15 @@
+# Berkas unggahan lokal (box art) - hanya .gitkeep yang dilacak
+uploads/*
+!uploads/.gitkeep
+
+# Log aplikasi dan server
+*.log
+logs/
+error_log
+
+# Berkas lingkungan & editor lokal
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
